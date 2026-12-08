@@ -11,7 +11,7 @@ headers = {
 
 # Define the model and your message payload
 data = {
-    "model": "meta-llama/llama-3.3-70b-instruct:free",
+    "model": "openrouter/free",
     "messages": [
         {"role": "system", "content": "You are a helpful chatbot."},
         {"role": "user", "content": "Hello, who are you?"}
